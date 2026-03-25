@@ -39,7 +39,7 @@ System.out.println(this.getName() + " antwortet " + name.getName() + ": " + antw
 }
 
 public String feedbackErhalten (Studierender name, String feedback){
-System.out.println("Feedback von " + name.getName() + " an" + this.name + ": " + feedback);
+System.out.println("Feedback von " + name.getName() + " an " + this.name + ": " + feedback);
 return feedback;
 }
 
